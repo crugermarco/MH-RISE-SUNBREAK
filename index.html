@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MH Rise & Sunbreak - Guía de Campo del Gremio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Rajdhani:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Partículas de chispas y brasas del fuego de Kamura y Elgado -->
+    <canvas id="sparkCanvas" class="spark-canvas"></canvas>
+    <div class="ember-vignette"></div>
+
+    <div class="page-container">
+        <!-- Encabezado del Gremio de Kamura y Elgado -->
+        <header class="guild-header">
+            <div class="guild-crest">
+                <span class="crest-rune">⛩️</span>
+                <span class="crest-swords">⚔️</span>
+                <span class="crest-rune">🏰</span>
+            </div>
+            <div class="title-wrap">
+                <span class="header-pretitle">GREMIO DE CAZADORES • ALDEA DE KAMURA & BASTIÓN DE ELGADO</span>
+                <h1 class="main-title">MONSTER HUNTER <span class="rise-highlight">RISE</span> <span class="sunbreak-highlight">SUNBREAK</span></h1>
+                <div class="header-divider">
+                    <span class="divider-line"></span>
+                    <span class="divider-gem">🔥</span>
+                    <span class="divider-line"></span>
+                </div>
+                <p class="subtitle">COMPENDIO TÁCTICO & NOTAS DE CAMPO DE CAZA</p>
+            </div>
+        </header>
+
+        <!-- Banner de estado del Gremio -->
+        <section id="globalStats" class="stats-banner">
+            <!-- Cargado dinámicamente -->
+        </section>
+
+        <!-- Controles de búsqueda y filtros elementales / expansión -->
+        <section class="controls-section">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="monsterSearch" placeholder="Buscar por monstruo, clasificación (Elder Dragon, Fanged Wyvern)..." autocomplete="off">
+                <button id="clearSearch" class="clear-btn" title="Limpiar búsqueda" style="display: none;">✕</button>
+            </div>
+
+            <!-- Filtro por juego / expansión -->
+            <div class="game-filters" id="gameFilters">
+                <span class="filter-label">Expansión:</span>
+                <div class="filter-chips">
+                    <button class="game-filter-btn active" data-game="all">Todas</button>
+                    <button class="game-filter-btn filter-rise" data-game="Rise">MH Rise</button>
+                    <button class="game-filter-btn filter-sunbreak" data-game="Sunbreak">MH Sunbreak</button>
+                </div>
+            </div>
+
+            <!-- Filtros por debilidad elemental -->
+            <div class="element-filters" id="elementFilters">
+                <span class="filter-label">Filtrar por debilidad (★★/★★★):</span>
+                <div class="filter-chips">
+                    <button class="elem-filter-btn active" data-element="all">
+                        <span class="filter-icon">❖</span> Todos
+                    </button>
+                    <button class="elem-filter-btn filter-fire" data-element="Fire">
+                        <span class="filter-icon">🔥</span> Fuego
+                    </button>
+                    <button class="elem-filter-btn filter-water" data-element="Water">
+                        <span class="filter-icon">💧</span> Agua
+                    </button>
+                    <button class="elem-filter-btn filter-thunder" data-element="Thunder">
+                        <span class="filter-icon">⚡</span> Rayo
+                    </button>
+                    <button class="elem-filter-btn filter-ice" data-element="Ice">
+                        <span class="filter-icon">❄️</span> Hielo
+                    </button>
+                    <button class="elem-filter-btn filter-dragon" data-element="Dragon">
+                        <span class="filter-icon">🐉</span> Draco
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contador de resultados -->
+        <div class="results-header">
+            <span id="resultsCount" class="results-count">Cargando compendio de monstruos...</span>
+        </div>
+
+        <!-- Cuadrícula de monstruos -->
+        <section id="monsterGrid" class="monster-grid">
+            <!-- Se carga desde JS -->
+        </section>
+    </div>
+
+    <!-- Modal: Notas de Campo del Cazador -->
+    <div id="monsterModal" class="modal" role="dialog" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="close-btn" aria-label="Cerrar ventana">
+                <span>✕</span>
+            </button>
+            <div id="modalDetails"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

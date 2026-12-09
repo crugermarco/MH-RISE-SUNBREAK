@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Velkhana",
+    "type": "Elder Dragon",
+    "weaknesses": {
+      "Fire": 3,
+      "Water": 1,
+      "Thunder": 2,
+      "Ice": 0,
+      "Dragon": 2
+    },
+    "breakable_parts": [
+      {
+        "part": "Head",
+        "rewards": ["Velkhana Crownhorn", "Velkhana Hardclaw"]
+      },
+      {
+        "part": "Wings",
+        "rewards": ["Velkhana Fellwing"]
+      },
+      {
+        "part": "Tail (Severable)",
+        "rewards": ["Velkhana Lash"]
+      }
+    ]
+  },
+  {
+    "name": "Namielle",
+    "type": "Elder Dragon",
+    "weaknesses": {
+      "Fire": 3,
+      "Water": 0,
+      "Thunder": 0,
+      "Ice": 1,
+      "Dragon": 2
+    },
+    "breakable_parts": [
+      {
+        "part": "Head",
+        "rewards": ["Namielle Hardhorn"]
+      },
+      {
+        "part": "Wings",
+        "rewards": ["Namielle Fellwing"]
+      },
+      {
+        "part": "Tail (Severable)",
+        "rewards": ["Namielle Lash"]
+      }
+    ]
+  },
+  {
+    "name": "Banbaro",
+    "type": "Brute Wyvern",
+    "weaknesses": {
+      "Fire": 2,
+      "Water": 0,
+      "Thunder": 1,
+      "Ice": 0,
+      "Dragon": 3
+    },
+    "breakable_parts": [
+      {
+        "part": "Horns",
+        "rewards": ["Banbaro Great Horn"]
+      },
+      {
+        "part": "Back",
+        "rewards": ["Banbaro Cortex"]
+      },
+      {
+        "part": "Legs",
+        "rewards": ["Banbaro Hardclaw"]
+      }
+    ]
+  },
+  {
+    "name": "Zinogre",
+    "type": "Fanged Wyvern",
+    "weaknesses": {
+      "Fire": 1,
+      "Water": 2,
+      "Thunder": 0,
+      "Ice": 3,
+      "Dragon": 0
+    },
+    "breakable_parts": [
+      {
+        "part": "Head",
+        "rewards": ["Zinogre Hardhorn"]
+      },
+      {
+        "part": "Back",
+        "rewards": ["Zinogre Electrofur+"]
+      },
+      {
+        "part": "Tail (Severable)",
+        "rewards": ["Zinogre Lash"]
+      }
+    ]
+  }
+]

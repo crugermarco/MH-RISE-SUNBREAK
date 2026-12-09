@@ -1,0 +1,844 @@
+/* ==========================================================================
+   MONSTER HUNTER RISE & SUNBREAK - GUÍA DE CAMPO DEL GREMIO
+   Visual System: Kamura & Elgado Warm Aesthetic
+   ========================================================================== */
+
+:root {
+    /* Paleta Principal - Fuego de Kamura & Carmesí de Sunbreak */
+    --bg-darkest: #0a0607;
+    --bg-main: #140b0d;
+    --bg-card: rgba(28, 14, 16, 0.92);
+    --bg-card-hover: rgba(42, 20, 24, 0.96);
+    --bg-modal: #1c0e11;
+
+    /* Metales y Acentos Cálidos del Gremio */
+    --guild-gold: #f59e0b;
+    --guild-gold-light: #fef08a;
+    --guild-gold-dark: #b45309;
+    --guild-amber: #d97706;
+    --warm-red: #ef4444;
+    --warm-crimson: #dc2626;
+    --sunbreak-purple: #9333ea;
+    --steel-border: #3f1a1d;
+    --steel-light: #7f2d33;
+
+    /* Destellos y Resplandor */
+    --spark-orange: #f97316;
+    --spark-glow: rgba(249, 115, 22, 0.4);
+    --sunbreak-glow: rgba(220, 38, 38, 0.5);
+    --warm-white: #fff7ed;
+
+    /* Elementos de Monster Hunter */
+    --elem-fire: #f97316;
+    --elem-fire-bg: rgba(249, 115, 22, 0.18);
+    --elem-water: #0284c7;
+    --elem-water-bg: rgba(2, 132, 199, 0.18);
+    --elem-thunder: #eab308;
+    --elem-thunder-bg: rgba(234, 179, 8, 0.18);
+    --elem-ice: #06b6d4;
+    --elem-ice-bg: rgba(6, 182, 212, 0.18);
+    --elem-dragon: #a855f7;
+    --elem-dragon-bg: rgba(168, 85, 247, 0.18);
+
+    /* Tipografías */
+    --font-heading: 'Cinzel', serif;
+    --font-tech: 'Rajdhani', sans-serif;
+    --font-body: 'Montserrat', sans-serif;
+
+    /* Sombras y Luces */
+    --shadow-card: 0 10px 25px -5px rgba(0, 0, 0, 0.8), 0 0 1px 1px rgba(245, 158, 11, 0.25);
+    --shadow-card-hover: 0 15px 35px -5px rgba(0, 0, 0, 0.9), 0 0 25px var(--sunbreak-glow), 0 0 2px 1px var(--guild-gold);
+}
+
+/* Reset y Base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-darkest);
+    color: var(--warm-white);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+    background-image: 
+        radial-gradient(circle at 50% 10%, rgba(185, 28, 28, 0.25) 0%, transparent 60%),
+        radial-gradient(circle at 85% 85%, rgba(217, 119, 6, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 15% 75%, rgba(147, 51, 234, 0.15) 0%, transparent 50%),
+        linear-gradient(180deg, #0a0607 0%, #140b0d 50%, #0d0708 100%);
+    background-attachment: fixed;
+}
+
+/* Lienzo de Chispas y Resplandor de Brasas */
+.spark-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.ember-vignette {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
+    background: radial-gradient(circle at 50% 50%, transparent 60%, rgba(15, 5, 7, 0.85) 100%);
+    box-shadow: inset 0 0 120px rgba(239, 68, 68, 0.08);
+}
+
+.page-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 5rem;
+    position: relative;
+    z-index: 3;
+}
+
+/* ==========================================================================
+   Encabezado del Gremio (Kamura & Elgado)
+   ========================================================================== */
+
+.guild-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    position: relative;
+}
+
+.guild-crest {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+    color: var(--guild-gold);
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 0 12px var(--spark-orange);
+}
+
+.title-wrap {
+    display: inline-block;
+}
+
+.header-pretitle {
+    font-family: var(--font-tech);
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    font-size: 0.85rem;
+    color: var(--guild-gold);
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 0 8px rgba(245, 158, 11, 0.3);
+}
+
+.main-title {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 5vw, 3.8rem);
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    color: var(--warm-white);
+    line-height: 1.1;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.9);
+}
+
+/* Destacado Cálido RISE y SUNBREAK */
+.rise-highlight {
+    background: linear-gradient(135deg, #ff8c00 0%, #ff4500 50%, #f59e0b 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 0 15px rgba(255, 120, 0, 0.6));
+    display: inline-block;
+}
+
+.sunbreak-highlight {
+    background: linear-gradient(135deg, #ff2a2a 0%, #ef233c 40%, #ffaa00 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 0 18px rgba(239, 68, 68, 0.7));
+    display: inline-block;
+    position: relative;
+}
+
+.header-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.divider-line {
+    height: 2px;
+    width: 120px;
+    background: linear-gradient(90deg, transparent, var(--guild-gold), transparent);
+}
+
+.divider-gem {
+    color: var(--warm-red);
+    font-size: 1.1rem;
+    text-shadow: 0 0 10px var(--warm-red);
+}
+
+.subtitle {
+    font-family: var(--font-tech);
+    font-size: 1rem;
+    letter-spacing: 0.15em;
+    color: #cbd5e1;
+    font-weight: 600;
+}
+
+/* ==========================================================================
+   Banner de Estadísticas Superiores
+   ========================================================================== */
+
+.stats-banner {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 2.5rem;
+}
+
+.stat-item {
+    background: var(--bg-card);
+    border: 1px solid var(--steel-border);
+    border-radius: 8px;
+    padding: 1.25rem;
+    text-align: center;
+    box-shadow: var(--shadow-card);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.stat-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--guild-gold-dark), var(--warm-red), var(--guild-gold));
+}
+
+.stat-item:hover {
+    transform: translateY(-3px);
+    border-color: var(--guild-amber);
+}
+
+.stat-item h3 {
+    font-family: var(--font-tech);
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    color: #94a3b8;
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+}
+
+.stat-item p {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--guild-gold-light);
+    text-shadow: 0 0 10px rgba(245, 158, 11, 0.4);
+}
+
+/* ==========================================================================
+   Controles, Búsqueda y Filtros
+   ========================================================================== */
+
+.controls-section {
+    background: rgba(20, 10, 12, 0.85);
+    border: 1px solid var(--steel-border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.search-box {
+    position: relative;
+    margin-bottom: 1.25rem;
+}
+
+.search-icon {
+    position: absolute;
+    left: 1.25rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.2rem;
+    color: var(--guild-amber);
+    pointer-events: none;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 1rem 3rem 1rem 3.25rem;
+    background: rgba(10, 5, 6, 0.9);
+    border: 1px solid var(--steel-border);
+    border-radius: 8px;
+    color: var(--warm-white);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.search-box input:focus {
+    outline: none;
+    border-color: var(--guild-gold);
+    box-shadow: 0 0 15px rgba(245, 158, 11, 0.3);
+}
+
+.clear-btn {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: #94a3b8;
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 0.25rem 0.5rem;
+    transition: color 0.2s;
+}
+
+.clear-btn:hover {
+    color: var(--warm-red);
+}
+
+.game-filters, .element-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.filter-label {
+    font-family: var(--font-tech);
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--guild-gold);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    min-width: 140px;
+}
+
+.filter-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.game-filter-btn, .elem-filter-btn {
+    background: rgba(15, 7, 8, 0.8);
+    border: 1px solid var(--steel-border);
+    color: #cbd5e1;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-family: var(--font-tech);
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.game-filter-btn:hover, .elem-filter-btn:hover {
+    border-color: var(--guild-amber);
+    color: var(--warm-white);
+    background: rgba(42, 20, 24, 0.9);
+}
+
+.game-filter-btn.active, .elem-filter-btn.active {
+    background: linear-gradient(135deg, var(--guild-gold-dark), var(--warm-red));
+    border-color: var(--guild-gold-light);
+    color: #fff;
+    box-shadow: 0 0 12px rgba(245, 158, 11, 0.4);
+}
+
+/* Colores específicos por elemento en filtros */
+.elem-filter-btn.filter-fire.active { background: linear-gradient(135deg, #c2410c, #f97316); }
+.elem-filter-btn.filter-water.active { background: linear-gradient(135deg, #0369a1, #0284c7); }
+.elem-filter-btn.filter-thunder.active { background: linear-gradient(135deg, #a16207, #eab308); color: #000; }
+.elem-filter-btn.filter-ice.active { background: linear-gradient(135deg, #0e7490, #06b6d4); }
+.elem-filter-btn.filter-dragon.active { background: linear-gradient(135deg, #6b21a8, #a855f7); }
+
+.results-header {
+    margin-bottom: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.results-count {
+    font-family: var(--font-tech);
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--guild-gold);
+    letter-spacing: 0.05em;
+}
+
+/* ==========================================================================
+   Cuadrícula y Tarjetas de Monstruos
+   ========================================================================== */
+
+.monster-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.75rem;
+}
+
+.monster-card {
+    background: var(--bg-card);
+    border: 1px solid var(--steel-border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: var(--shadow-card);
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.monster-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--guild-gold), var(--warm-red), var(--spark-orange));
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+.monster-card:hover {
+    transform: translateY(-6px) scale(1.01);
+    background: var(--bg-card-hover);
+    border-color: var(--guild-gold);
+    box-shadow: var(--shadow-card-hover);
+}
+
+.monster-card:hover::before {
+    opacity: 1;
+}
+
+/* Layout Superior de la Tarjeta con Ícono HD */
+.card-top-row {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.icon-frame {
+    width: 72px;
+    height: 72px;
+    min-width: 72px;
+    border-radius: 12px;
+    background: radial-gradient(circle at 50% 50%, rgba(50, 20, 25, 0.9), rgba(15, 6, 8, 0.95));
+    border: 2px solid var(--guild-gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6), inset 0 0 10px rgba(245, 158, 11, 0.2);
+    position: relative;
+}
+
+.monster-icon-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.8));
+    transition: transform 0.3s ease;
+}
+
+.monster-card:hover .monster-icon-img {
+    transform: scale(1.1);
+}
+
+.card-title-group {
+    flex: 1;
+    min-width: 0;
+}
+
+.monster-name {
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--warm-white);
+    margin-bottom: 0.25rem;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 0.4rem;
+}
+
+.game-badge {
+    font-family: var(--font-tech);
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.15rem 0.5rem;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.game-badge.badge-rise {
+    background: rgba(245, 158, 11, 0.2);
+    color: var(--guild-gold-light);
+    border: 1px solid rgba(245, 158, 11, 0.4);
+}
+
+.game-badge.badge-sunbreak {
+    background: rgba(220, 38, 38, 0.25);
+    color: #fca5a5;
+    border: 1px solid rgba(220, 38, 38, 0.5);
+}
+
+.threat-rating {
+    font-family: var(--font-tech);
+    font-weight: 700;
+    font-size: 0.8rem;
+    color: var(--guild-gold);
+    letter-spacing: 0.05em;
+}
+
+.monster-type-badge {
+    display: inline-block;
+    font-family: var(--font-tech);
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.75rem;
+}
+
+.monster-type-badge.elder-dragon {
+    color: #c084fc;
+    text-shadow: 0 0 8px rgba(192, 132, 252, 0.4);
+}
+
+/* Debilidades Rápidas en Tarjeta */
+.quick-weaknesses {
+    background: rgba(12, 6, 8, 0.6);
+    border: 1px solid rgba(245, 158, 11, 0.15);
+    border-radius: 8px;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.weakness-title {
+    font-family: var(--font-tech);
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+.weakness-chips-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+.weakness-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    font-family: var(--font-tech);
+    font-weight: 700;
+    font-size: 0.8rem;
+    background: rgba(255, 255, 255, 0.05);
+    color: #e2e8f0;
+}
+
+.weakness-chip.elem-fire { background: var(--elem-fire-bg); color: #ff8c00; border: 1px solid rgba(249, 115, 22, 0.3); }
+.weakness-chip.elem-water { background: var(--elem-water-bg); color: #38bdf8; border: 1px solid rgba(2, 132, 199, 0.3); }
+.weakness-chip.elem-thunder { background: var(--elem-thunder-bg); color: #fde047; border: 1px solid rgba(234, 179, 8, 0.3); }
+.weakness-chip.elem-ice { background: var(--elem-ice-bg); color: #67e8f9; border: 1px solid rgba(6, 182, 212, 0.3); }
+.weakness-chip.elem-dragon { background: var(--elem-dragon-bg); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.3); }
+
+.card-action-hint {
+    text-align: right;
+    font-family: var(--font-tech);
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--guild-gold);
+    transition: color 0.2s;
+}
+
+.monster-card:hover .card-action-hint {
+    color: var(--warm-white);
+}
+
+/* ==========================================================================
+   Ventana Modal (Notas de Campo del Cazador)
+   ========================================================================== */
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 100;
+}
+
+.modal-backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(8, 4, 5, 0.85);
+    backdrop-filter: blur(10px);
+}
+
+.modal-content {
+    position: relative;
+    max-width: 850px;
+    width: 92%;
+    max-height: 90vh;
+    overflow-y: auto;
+    margin: 4vh auto;
+    background: var(--bg-modal);
+    border: 2px solid var(--guild-gold);
+    border-radius: 16px;
+    padding: 2.25rem;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.9), 0 0 30px var(--spark-glow);
+    color: var(--warm-white);
+    z-index: 101;
+}
+
+.close-btn {
+    position: absolute;
+    top: 1.25rem;
+    right: 1.25rem;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid var(--steel-border);
+    color: var(--warm-white);
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.close-btn:hover {
+    background: var(--warm-red);
+    border-color: var(--warm-red);
+    transform: rotate(90deg);
+}
+
+/* Modal Header con Ícono HD Grande */
+.modal-header-container {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--steel-border);
+    margin-bottom: 1.75rem;
+}
+
+.modal-icon-frame {
+    width: 110px;
+    height: 110px;
+    min-width: 110px;
+    border-radius: 16px;
+    background: radial-gradient(circle at 50% 50%, rgba(60, 20, 25, 0.95), rgba(12, 5, 7, 0.98));
+    border: 3px solid var(--guild-gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.8), 0 0 20px rgba(245, 158, 11, 0.3);
+}
+
+.modal-icon-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.8));
+}
+
+.modal-header-info {
+    flex: 1;
+}
+
+.modal-title {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--warm-white);
+    margin-bottom: 0.4rem;
+    line-height: 1.1;
+}
+
+.modal-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.modal-type-tag {
+    font-family: var(--font-tech);
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #cbd5e1;
+}
+
+.modal-type-tag.elder-dragon {
+    color: #c084fc;
+}
+
+.modal-threat-badge {
+    font-family: var(--font-tech);
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--guild-gold);
+    background: rgba(245, 158, 11, 0.15);
+    padding: 0.2rem 0.75rem;
+    border-radius: 6px;
+    border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.modal-grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+@media (max-width: 768px) {
+    .modal-grid-layout {
+        grid-template-columns: 1fr;
+    }
+    .modal-header-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .modal-meta-row {
+        justify-content: center;
+    }
+}
+
+.modal-section-title {
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    color: var(--guild-gold);
+    margin-bottom: 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--steel-border);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.weakness-table {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.weakness-row-pro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.6rem 0.9rem;
+    background: rgba(12, 6, 8, 0.7);
+    border: 1px solid var(--steel-border);
+    border-radius: 8px;
+}
+
+.elem-badge-label {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: var(--font-tech);
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.star-rating {
+    font-size: 1.1rem;
+    letter-spacing: 0.1em;
+}
+
+.star-rating .star {
+    color: var(--guild-gold);
+    text-shadow: 0 0 6px rgba(245, 158, 11, 0.5);
+}
+
+.tactical-advice-box {
+    background: rgba(25, 12, 15, 0.9);
+    border: 1px solid var(--guild-amber);
+    border-radius: 10px;
+    padding: 1.25rem;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    box-shadow: inset 0 0 15px rgba(245, 158, 11, 0.08);
+}
+
+.tactical-advice-box strong {
+    font-family: var(--font-tech);
+    color: var(--guild-gold);
+    letter-spacing: 0.08em;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+/* Estado vacío */
+.empty-state {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: var(--bg-card);
+    border: 1px dashed var(--steel-border);
+    border-radius: 12px;
+    grid-column: 1 / -1;
+}
+
+.empty-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}

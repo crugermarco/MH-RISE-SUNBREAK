@@ -1,0 +1,1022 @@
+[
+  {
+    "name": "Aknosom",
+    "type": "Bird Wyvern",
+    "game": "Rise",
+    "threat": 2,
+    "weaknesses": {
+      "Water": 3,
+      "Thunder": 2,
+      "Ice": 1,
+      "Fire": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Aknosom_Icon.png",
+    "note": "Alza su cresta para lanzar bolas de fuego. Inflígele plaga de agua con tu Cordóptero para ablandar su plumaje metálico y enfócate en romper su cresta."
+  },
+  {
+    "name": "Almudron",
+    "type": "Leviathan",
+    "game": "Rise",
+    "threat": 4,
+    "weaknesses": {
+      "Fire": 3,
+      "Ice": 2,
+      "Thunder": 1,
+      "Water": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Almudron_Icon_VEC.png",
+    "note": "Genera estructuras de lodo denso. Cuando sostiene una bola de lodo gigante con la cola, ataca esa zona con Fuego para destruirla antes del azote."
+  },
+  {
+    "name": "Anjanath",
+    "type": "Brute Wyvern",
+    "game": "Rise",
+    "threat": 3,
+    "weaknesses": {
+      "Water": 3,
+      "Ice": 2,
+      "Thunder": 1,
+      "Fire": 0,
+      "Dragon": 1
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Anjanath_Icon.png",
+    "note": "Cuando despliega sus velas nasales y sobrecalienta su garganta, ataca su cabeza con armas de Agua para provocar una explosión interna que lo derriba."
+  },
+  {
+    "name": "Apex Arzuros",
+    "type": "Fanged Beast",
+    "game": "Rise",
+    "threat": 5,
+    "weaknesses": {
+      "Fire": 3,
+      "Ice": 2,
+      "Thunder": 1,
+      "Water": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Apex_Arzuros_Icon.png",
+    "note": "Bestia Apex furiosa. Sus rugidos generan ondas expansivas letales. Usa el frenesí de Cordóptero para esquivar lateralmente sus zarpazos demoledores."
+  },
+  {
+    "name": "Apex Diablos",
+    "type": "Flying Wyvern",
+    "game": "Rise",
+    "threat": 6,
+    "weaknesses": {
+      "Ice": 3,
+      "Water": 2,
+      "Dragon": 1,
+      "Fire": 0,
+      "Thunder": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Apex_Diablos_Icon.png",
+    "note": "Líder Apex con cuernos colosales. Sus embestidas bajo tierra barren grandes distancias. Ataca sus patas y cola con armas de Hielo tras sus carreras."
+  },
+  {
+    "name": "Apex Mizutsune",
+    "type": "Leviathan",
+    "game": "Rise",
+    "threat": 6,
+    "weaknesses": {
+      "Thunder": 3,
+      "Dragon": 2,
+      "Ice": 1,
+      "Fire": 0,
+      "Water": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Apex_Mizutsune_Icon.png",
+    "note": "Invoca burbujas carmesí explosivas hipercalientes. Concentra tus ataques de Rayo en su cabeza y patas delanteras para cortar sus giros dancísticos."
+  },
+  {
+    "name": "Apex Rathalos",
+    "type": "Flying Wyvern",
+    "game": "Rise",
+    "threat": 6,
+    "weaknesses": {
+      "Dragon": 3,
+      "Thunder": 2,
+      "Water": 1,
+      "Fire": 0,
+      "Ice": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Apex_Rathalos_Icon.png",
+    "note": "Domina el cielo desatando llamaradas infernales continuas. Derríbalo mientras vuela usando ataques verticales de Cordóptero dirigidos a sus alas."
+  },
+  {
+    "name": "Apex Rathian",
+    "type": "Flying Wyvern",
+    "game": "Rise",
+    "threat": 5,
+    "weaknesses": {
+      "Dragon": 3,
+      "Thunder": 2,
+      "Water": 1,
+      "Fire": 0,
+      "Ice": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Apex_Rathian_Icon.png",
+    "note": "Inyecta un veneno letal acrecentado con sus púas caudales. Cortar su cola de inmediato es vital para mermar el alcance de sus volteretas."
+  },
+  {
+    "name": "Apex Zinogre",
+    "type": "Fanged Wyvern",
+    "game": "Rise",
+    "threat": 6,
+    "weaknesses": {
+      "Ice": 3,
+      "Water": 2,
+      "Fire": 1,
+      "Thunder": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Apex_Zinogre_Icon.png",
+    "note": "Se mantiene en estado electrizado continuo sin descanso. Ataca su cabeza con Hielo durante sus breves recuperaciones tras pisotones de rayo."
+  },
+  {
+    "name": "Arzuros",
+    "type": "Fanged Beast",
+    "game": "Rise",
+    "threat": 1,
+    "weaknesses": {
+      "Fire": 3,
+      "Ice": 2,
+      "Thunder": 1,
+      "Water": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Arzuros_Icon.png",
+    "note": "Si llevas miel en la bolsa intentará atraparte para comérsela, abriendo una ventana perfecta para atacarlo por la espalda con armas de Fuego."
+  },
+  {
+    "name": "Astalos",
+    "type": "Flying Wyvern",
+    "game": "Sunbreak",
+    "threat": 4,
+    "weaknesses": {
+      "Ice": 3,
+      "Fire": 2,
+      "Water": 1,
+      "Thunder": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRS-Astalos_Icon.png",
+    "note": "Carga electricidad verde vibrante en cabeza, alas y cola. Ataca y rompe las partes hiper-cargadas antes de que ejecute su pisotón cortante."
+  },
+  {
+    "name": "Aurora Somnacanth",
+    "type": "Leviathan",
+    "game": "Sunbreak",
+    "threat": 4,
+    "weaknesses": {
+      "Fire": 3,
+      "Thunder": 2,
+      "Dragon": 1,
+      "Water": 0,
+      "Ice": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRS-Aurora_Somnacanth_Icon.png",
+    "note": "Subespecie helada. Expulsa aliento de escarcha congelante en ráfaga. Rompe sus crestas con Fuego para derretir su recubrimiento glacial."
+  },
+  {
+    "name": "Barioth",
+    "type": "Flying Wyvern",
+    "game": "Rise",
+    "threat": 3,
+    "weaknesses": {
+      "Fire": 3,
+      "Thunder": 2,
+      "Water": 0,
+      "Ice": 0,
+      "Dragon": 1
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Barioth_Icon.png",
+    "note": "Aprovecha el hielo para saltar ágilmente. Destruye las púas de sus alas con armas de Fuego para que tropiece al aterrizar tras cada embestida."
+  },
+  {
+    "name": "Barroth",
+    "type": "Brute Wyvern",
+    "game": "Rise",
+    "threat": 2,
+    "weaknesses": {
+      "Fire": 3,
+      "Ice": 2,
+      "Thunder": 0,
+      "Water": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Barroth_Icon.png",
+    "note": "Se cubre de lodo. Usa armas o cápsulas de Agua para quitarle el barro (vulnerable a Agua cuando está embarrado, vulnerable a Fuego al limpiarse)."
+  },
+  {
+    "name": "Basarios",
+    "type": "Flying Wyvern",
+    "game": "Rise",
+    "threat": 2,
+    "weaknesses": {
+      "Dragon": 3,
+      "Water": 2,
+      "Ice": 1,
+      "Fire": 0,
+      "Thunder": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Basarios_Icon.png",
+    "note": "Su piel de piedra hace rebotar las armas. Utiliza bombas de barril, daño de fuego para ablandarlo o armas con afilado blanco/violeta en su vientre."
+  },
+  {
+    "name": "Bazelgeuse",
+    "type": "Flying Wyvern",
+    "game": "Rise",
+    "threat": 5,
+    "weaknesses": {
+      "Thunder": 3,
+      "Ice": 2,
+      "Dragon": 1,
+      "Fire": 0,
+      "Water": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Bazelgeuse_Icon.png",
+    "note": "Suelta escamas explosivas. Cuando sus bombas brillen al rojo vivo, ataca su garganta y cola con Rayo para detonarlas de forma segura."
+  },
+  {
+    "name": "Bishaten",
+    "type": "Fanged Beast",
+    "game": "Rise",
+    "threat": 2,
+    "weaknesses": {
+      "Ice": 3,
+      "Fire": 2,
+      "Thunder": 1,
+      "Water": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Bishaten_Icon.png",
+    "note": "Usa su cola como pivote para lanzar frutas. Atácalo mientras esté equilibrado sobre su cola para hacerlo caer y robar sus frutas curativas."
+  },
+  {
+    "name": "Blood Orange Bishaten",
+    "type": "Fanged Beast",
+    "game": "Sunbreak",
+    "threat": 3,
+    "weaknesses": {
+      "Water": 3,
+      "Ice": 2,
+      "Thunder": 1,
+      "Fire": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRS-Blood_Orange_Bishaten_Icon.png",
+    "note": "Arroja apiñas inflamables en lugar de frutos. Golpea su cola para hacerlo rodar y lograr que sus propias piñas estallen bajo su cuerpo."
+  },
+  {
+    "name": "Chameleos",
+    "type": "Elder Dragon",
+    "game": "Rise",
+    "threat": 5,
+    "weaknesses": {
+      "Fire": 3,
+      "Dragon": 2,
+      "Thunder": 1,
+      "Water": 0,
+      "Ice": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Chameleos_Icon.png",
+    "note": "Se vuelve invisible con su niebla de veneno. Rompe el cuerno de su cabeza para inutilizar su capacidad de camuflaje y disipar la bruma."
+  },
+  {
+    "name": "Crimson Glow Valstrax",
+    "type": "Elder Dragon",
+    "game": "Rise",
+    "threat": 6,
+    "weaknesses": {
+      "Fire": 2,
+      "Water": 2,
+      "Thunder": 2,
+      "Ice": 2,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Crimson_Glow_Valstrax_Icon.png",
+    "note": "Inhala energía de draco en su pecho. Cuando veas que su pecho se ilumina en rojo, golpéalo agresivamente para causar una explosión interna de derribo."
+  },
+  {
+    "name": "Daimyo Hermitaur",
+    "type": "Carapaceon",
+    "game": "Sunbreak",
+    "threat": 3,
+    "weaknesses": {
+      "Thunder": 3,
+      "Fire": 2,
+      "Ice": 1,
+      "Water": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRS-Daimyo_Hermitaur_Icon.png",
+    "note": "Usa un cráneo de Monoblos como coraza. Ataca con martillos o armas de Rayo para fracturar el caparazón y debilitar su guardia de pinzas."
+  },
+  {
+    "name": "Diablos",
+    "type": "Flying Wyvern",
+    "game": "Rise",
+    "threat": 4,
+    "weaknesses": {
+      "Ice": 3,
+      "Water": 2,
+      "Dragon": 1,
+      "Fire": 0,
+      "Thunder": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Diablos_Icon.png",
+    "note": "Se sumerge para embestir desde abajo. Usa bombas sónicas cuando esté bajo tierra (si no está enfurecido) para atraparlo y fracturar sus cuernos."
+  },
+  {
+    "name": "Espinas",
+    "type": "Flying Wyvern",
+    "game": "Sunbreak",
+    "threat": 4,
+    "weaknesses": {
+      "Ice": 3,
+      "Water": 2,
+      "Dragon": 1,
+      "Fire": 0,
+      "Thunder": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRS-Espinas_Icon.png",
+    "note": "Duerme profundamente al inicio. Al enfurecerse, sus púas se tiñen de rojo y su piel se vuelve blanda. Ataca con Hielo cuando sus espinas brillen."
+  },
+  {
+    "name": "Furious Rajang",
+    "type": "Fanged Beast",
+    "game": "Sunbreak",
+    "threat": 6,
+    "weaknesses": {
+      "Ice": 3,
+      "Water": 2,
+      "Fire": 0,
+      "Thunder": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRS-Furious_Rajang_Icon.png",
+    "note": "Variante rabiosa permanente. Concentra tus ataques de Hielo en su cabeza durante sus fases de rabia para romper sus cuernos e interrumpir su haz de energía."
+  },
+  {
+    "name": "Gaismagorm",
+    "type": "Elder Dragon",
+    "game": "Sunbreak",
+    "threat": 6,
+    "weaknesses": {
+      "Dragon": 3,
+      "Thunder": 2,
+      "Fire": 1,
+      "Water": 0,
+      "Ice": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRS-Gaismagorm_Icon.png",
+    "note": "El Archidemonio del Abismo. Genera núcleos de Quirio cristalizado. Utiliza las balistas portátiles para destruir los puntos rojos cuando intente trepar."
+  },
+  {
+    "name": "Garangolm",
+    "type": "Fanged Beast",
+    "game": "Sunbreak",
+    "threat": 4,
+    "weaknesses": {
+      "Thunder": 3,
+      "Ice": 2,
+      "Fire": 1,
+      "Water": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRS-Garangolm_Icon.png",
+    "note": "Uno de los Tres Señores. Recubre un brazo de magma y el otro de musgo acuático. Destruye la coraza de ambos brazos para derribarlo contra el suelo."
+  },
+  {
+    "name": "Gold Rathian",
+    "type": "Flying Wyvern",
+    "game": "Sunbreak",
+    "threat": 5,
+    "weaknesses": {
+      "Thunder": 3,
+      "Water": 2,
+      "Ice": 1,
+      "Fire": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRS-Gold_Rathian_Icon.png",
+    "note": "Entra en estado Llama Incandescente al enfurecerse. Golpea su cabeza intensamente con armas de Rayo para desactivar su fuego dorado."
+  },
+  {
+    "name": "Gore Magala",
+    "type": "Magala",
+    "game": "Sunbreak",
+    "threat": 4,
+    "weaknesses": {
+      "Fire": 3,
+      "Thunder": 2,
+      "Dragon": 1,
+      "Water": 0,
+      "Ice": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRS-Gore_Magala_Icon.png",
+    "note": "Propaga el virus de la Cólera. Supera la infección atacándolo continuamente para ganar una bonificación de afinidad crítica y romper sus antenas."
+  },
+  {
+    "name": "Goss Harag",
+    "type": "Fanged Beast",
+    "game": "Rise",
+    "threat": 4,
+    "weaknesses": {
+      "Fire": 3,
+      "Thunder": 2,
+      "Water": 0,
+      "Ice": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Goss_Harag_Icon.png",
+    "note": "Congela su saliva para crear imponentes espadas de hielo. Rompe las hojas glaciales de sus brazos con Fuego para causarle un fuerte derribo."
+  },
+  {
+    "name": "Great Baggi",
+    "type": "Bird Wyvern",
+    "game": "Rise",
+    "threat": 1,
+    "weaknesses": {
+      "Fire": 3,
+      "Thunder": 2,
+      "Water": 1,
+      "Ice": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Great_Baggi_Icon.png",
+    "note": "Lanza proyectiles somníferos. Enfócate en su cresta craneal para debilitar el liderazgo de su manada de Baggis."
+  },
+  {
+    "name": "Great Izuchi",
+    "type": "Bird Wyvern",
+    "game": "Rise",
+    "threat": 1,
+    "weaknesses": {
+      "Thunder": 3,
+      "Fire": 2,
+      "Water": 1,
+      "Ice": 1,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Great_Izuchi_Icon.png",
+    "note": "Ataca en formación sincronizada con dos subordinados. Ataca su cola hozada con armas de Rayo para inutilizar sus barridos cortantes."
+  },
+  {
+    "name": "Great Wroggi",
+    "type": "Bird Wyvern",
+    "game": "Rise",
+    "threat": 1,
+    "weaknesses": {
+      "Ice": 3,
+      "Water": 2,
+      "Thunder": 1,
+      "Fire": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Great_Wroggi_Icon.png",
+    "note": "Infla su saco de veneno cervical para expulsar toxinas. Rompe el saco en su cuello usando armas de Hielo para limitar sus nubes venenosas."
+  },
+  {
+    "name": "Jyuratodus",
+    "type": "Piscine Wyvern",
+    "game": "Rise",
+    "threat": 2,
+    "weaknesses": {
+      "Thunder": 3,
+      "Fire": 2,
+      "Water": 0,
+      "Ice": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Jyuratodus_Icon.png",
+    "note": "Se envuelve en gruesas capas de lodo. Usa armas de Rayo para romper la coraza de barro y exponer sus partes vulnerables."
+  },
+  {
+    "name": "Khezu",
+    "type": "Flying Wyvern",
+    "game": "Rise",
+    "threat": 2,
+    "weaknesses": {
+      "Fire": 3,
+      "Water": 0,
+      "Thunder": 0,
+      "Ice": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Khezu_Icon.png",
+    "note": "Descarga electricidad a través de su piel y se cuelga del techo. Ataca su cuerpo estirado con armas de Fuego cuando termine su descarga en domo."
+  },
+  {
+    "name": "Kulu-Ya-Ku",
+    "type": "Bird Wyvern",
+    "game": "Rise",
+    "threat": 1,
+    "weaknesses": {
+      "Water": 3,
+      "Ice": 2,
+      "Thunder": 2,
+      "Fire": 1,
+      "Dragon": 1
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Kulu-Ya-Ku_Icon.png",
+    "note": "Desentierra rocas para usarlas como escudo y garrote. Lánzale un proyectil o golpéalo en las extremidades para que suelte la piedra."
+  },
+  {
+    "name": "Kushala Daora",
+    "type": "Elder Dragon",
+    "game": "Rise",
+    "threat": 5,
+    "weaknesses": {
+      "Thunder": 3,
+      "Fire": 2,
+      "Dragon": 1,
+      "Water": 0,
+      "Ice": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Kushala_Daora_Icon.png",
+    "note": "Genera tormentas de viento cortante. Rompe el cuerno de su cabeza para desactivar su barrera eufónica y derribarlo de los tornados."
+  },
+  {
+    "name": "Lagombi",
+    "type": "Fanged Beast",
+    "game": "Rise",
+    "threat": 1,
+    "weaknesses": {
+      "Fire": 3,
+      "Thunder": 2,
+      "Water": 0,
+      "Ice": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Lagombi_Icon.png",
+    "note": "Se desliza velozmente sobre su vientre. Lanza una bomba sónica en su trayectoria para hacerlo tropezar y quedar desorientado."
+  },
+  {
+    "name": "Lucent Nargacuga",
+    "type": "Flying Wyvern",
+    "game": "Sunbreak",
+    "threat": 5,
+    "weaknesses": {
+      "Ice": 3,
+      "Dragon": 2,
+      "Water": 1,
+      "Fire": 0,
+      "Thunder": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRS-Lucent_Nargacuga_Icon.png",
+    "note": "Subespecie sigilosa que se vuelve invisible en la niebla nocturna. Dispara púas envenenadas de la cola; ataca con Hielo guiándote por el brillo de sus ojos."
+  },
+  {
+    "name": "Lunagaron",
+    "type": "Fanged Wyvern",
+    "game": "Sunbreak",
+    "threat": 4,
+    "weaknesses": {
+      "Fire": 3,
+      "Thunder": 2,
+      "Dragon": 1,
+      "Water": 0,
+      "Ice": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRS-Lunagaron_Icon.png",
+    "note": "El Hombre Lobo de los Tres Señores. Recubre su cuerpo de escarcha al ponerse sobre dos patas. Destruye la coraza glacial con Fuego."
+  },
+  {
+    "name": "Magma Almudron",
+    "type": "Leviathan",
+    "game": "Sunbreak",
+    "threat": 4,
+    "weaknesses": {
+      "Water": 3,
+      "Ice": 2,
+      "Thunder": 1,
+      "Fire": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRS-Magma_Almudron_Icon.png",
+    "note": "Subespecie volcánica que nada en la lava. Enfría la bola de magma de su cola con armas de Agua para desatar una detonación de derribo."
+  },
+  {
+    "name": "Magnamalo",
+    "type": "Fanged Wyvern",
+    "game": "Rise",
+    "threat": 5,
+    "weaknesses": {
+      "Water": 3,
+      "Thunder": 2,
+      "Fire": 0,
+      "Ice": 1,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Magnamalo_Icon.png",
+    "note": "Monstruo insignia de Rise. Enciende Fuego del Demonio morado en su cuerpo. Golpea las zonas encendidas con Agua para causar detonaciones que lo derriban."
+  },
+  {
+    "name": "Malzeno",
+    "type": "Elder Dragon",
+    "game": "Sunbreak",
+    "threat": 6,
+    "weaknesses": {
+      "Dragon": 3,
+      "Fire": 2,
+      "Ice": 1,
+      "Water": 0,
+      "Thunder": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHR_Malzeno_Icon.png",
+    "note": "Dragón insignia de Sunbreak. Comanda a las mariposas Quirio e inflige Plaga de Sangre. Ataca las partes resplandecientes de su cuello durante su metamorfosis."
+  },
+  {
+    "name": "Mizutsune",
+    "type": "Leviathan",
+    "game": "Rise",
+    "threat": 3,
+    "weaknesses": {
+      "Thunder": 3,
+      "Dragon": 2,
+      "Ice": 1,
+      "Fire": 0,
+      "Water": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHR_Mizutsune_Icon.png",
+    "note": "Se desliza grácilmente produciendo burbujas resbaladizas. Ataca sus patas delanteras y cresta con armas de Rayo para romper su equilibrio."
+  },
+  {
+    "name": "Nargacuga",
+    "type": "Flying Wyvern",
+    "game": "Rise",
+    "threat": 3,
+    "weaknesses": {
+      "Thunder": 3,
+      "Fire": 2,
+      "Ice": 1,
+      "Water": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Nargacuga_Icon.png",
+    "note": "Depredador ágil en las sombras. Cortar su cola o romper las cuchillas alares con armas de Rayo limita severamente sus saltos mortales."
+  },
+  {
+    "name": "Narwa the Allmother",
+    "type": "Elder Dragon",
+    "game": "Rise",
+    "threat": 6,
+    "weaknesses": {
+      "Dragon": 3,
+      "Ice": 2,
+      "Fire": 1,
+      "Thunder": 0,
+      "Water": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Narwa_the_Allmother_Icon.png",
+    "note": "Forma suprema que absorbió el poder de Ibushi. Eleva plataformas magnéticas. Dispara a su saco ventral resplandeciente cuando cargue energía."
+  },
+  {
+    "name": "Pukei-Pukei",
+    "type": "Bird Wyvern",
+    "game": "Rise",
+    "threat": 2,
+    "weaknesses": {
+      "Thunder": 3,
+      "Ice": 2,
+      "Fire": 1,
+      "Water": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Pukei-Pukei_Icon.png",
+    "note": "Consume frutas para rociar veneno espeso por la boca y la cola. Corta su cola para reducir el abanico de rociado Venenoso."
+  },
+  {
+    "name": "Pyre Rakna-Kadaki",
+    "type": "Temnoceran",
+    "game": "Sunbreak",
+    "threat": 4,
+    "weaknesses": {
+      "Water": 3,
+      "Ice": 2,
+      "Thunder": 1,
+      "Fire": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRS-Pyre_Rakna-Kadaki_Icon.png",
+    "note": "Subespecie que usa hilo explosivo e imanta a sus crías Pyrantula como minas detonantes. Rompe las capas de seda de sus patas usando Agua."
+  },
+  {
+    "name": "Rajang",
+    "type": "Fanged Beast",
+    "game": "Rise",
+    "threat": 5,
+    "weaknesses": {
+      "Ice": 3,
+      "Water": 2,
+      "Fire": 0,
+      "Thunder": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Rajang_Icon.png",
+    "note": "Al entrar en estado Dorado, ataca su cola con Hielo para despojarlo de la rabia y ablandar el endurecimiento de sus extremidades."
+  },
+  {
+    "name": "Rakna-Kadaki",
+    "type": "Temnoceran",
+    "game": "Rise",
+    "threat": 4,
+    "weaknesses": {
+      "Ice": 3,
+      "Water": 2,
+      "Thunder": 1,
+      "Fire": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHR_Rakna_Icon.png",
+    "note": "Se envuelve en capas protectoras de seda blanca. Destruye la seda de sus patas para derribarla y enfócate en golpear su voluminoso saco abdomen."
+  },
+  {
+    "name": "Rathalos",
+    "type": "Flying Wyvern",
+    "game": "Rise",
+    "threat": 4,
+    "weaknesses": {
+      "Dragon": 3,
+      "Thunder": 2,
+      "Water": 1,
+      "Ice": 1,
+      "Fire": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Rathalos_Icon.png",
+    "note": "Domina el combate aéreo lanzando bocanadas de fuego. Rompe sus alas para entorpecer su vuelo y aprovecha los ataques aéreos de Cordóptero."
+  },
+  {
+    "name": "Rathian",
+    "type": "Flying Wyvern",
+    "game": "Rise",
+    "threat": 3,
+    "weaknesses": {
+      "Dragon": 3,
+      "Thunder": 2,
+      "Water": 1,
+      "Ice": 1,
+      "Fire": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Rathian_Icon.png",
+    "note": "Reina de la tierra. Corta su cola de inmediato para neutralizar el veneno en sus volteretas espinosas y golpea su cabeza cuando ruja."
+  },
+  {
+    "name": "Royal Ludroth",
+    "type": "Leviathan",
+    "game": "Rise",
+    "threat": 2,
+    "weaknesses": {
+      "Fire": 3,
+      "Thunder": 2,
+      "Ice": 1,
+      "Water": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Royal_Ludroth_Icon.png",
+    "note": "Su melena esponjosa retiene agua para potenciar sus embestidas. Destruye la esponja de su cuello con armas de Fuego para agotarlo."
+  },
+  {
+    "name": "Scorned Magnamalo",
+    "type": "Fanged Wyvern",
+    "game": "Sunbreak",
+    "threat": 6,
+    "weaknesses": {
+      "Water": 3,
+      "Thunder": 2,
+      "Ice": 1,
+      "Fire": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRS-Scorned_Magnamalo_Icon.png",
+    "note": "Variante marcada por implacables batallas. Equipa espadas de brazo prominentes; destruye el Fuego del Demonio en su cuerno para evitar su embestida fatal."
+  },
+  {
+    "name": "Seething Bazelgeuse",
+    "type": "Flying Wyvern",
+    "game": "Sunbreak",
+    "threat": 5,
+    "weaknesses": {
+      "Ice": 3,
+      "Thunder": 2,
+      "Water": 1,
+      "Fire": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRS-Seething_Bazelgeuse_Icon.png",
+    "note": "Sus escamas explosivas alcanzan un estado incandescente violáceo. Ataca su cabeza con Hielo para obligar a que sus bombas estallen prematuramente."
+  },
+  {
+    "name": "Seregios",
+    "type": "Flying Wyvern",
+    "game": "Sunbreak",
+    "threat": 4,
+    "weaknesses": {
+      "Thunder": 3,
+      "Ice": 2,
+      "Water": 1,
+      "Fire": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHR_Seregios_Icon.png",
+    "note": "Dispara escamas cortantes que infligen sangrado. Rodar repetidamente o comer pescado cura el sangrado. Ataca sus patas con Rayo para derribarlo."
+  },
+  {
+    "name": "Shagaru Magala",
+    "type": "Elder Dragon",
+    "game": "Sunbreak",
+    "threat": 6,
+    "weaknesses": {
+      "Dragon": 3,
+      "Fire": 2,
+      "Thunder": 1,
+      "Water": 0,
+      "Ice": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHR_Shagaru_Icon.png",
+    "note": "Forma madura y dorada del Gore Magala. Desata lluvias de geysers de Cólera purpúrea. Ataca su cabeza para romper sus majestuosos cuernos."
+  },
+  {
+    "name": "Shogun Ceanataur",
+    "type": "Carapaceon",
+    "game": "Sunbreak",
+    "threat": 3,
+    "weaknesses": {
+      "Thunder": 3,
+      "Ice": 2,
+      "Fire": 1,
+      "Water": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRS-Shogun_Ceanataur_Icon.png",
+    "note": "Equipado con garras extremadamente afiladas que causan sangrado. Rompe sus pinzas usando armas de Rayo para acortar su alcance."
+  },
+  {
+    "name": "Silver Rathalos",
+    "type": "Flying Wyvern",
+    "game": "Sunbreak",
+    "threat": 5,
+    "weaknesses": {
+      "Water": 3,
+      "Thunder": 2,
+      "Ice": 1,
+      "Fire": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRS-Silver_Rathalos_Icon.png",
+    "note": "Entra en estado Llama Azur liberando ráfagas incandescentes. Ataca su cabeza con armas de Agua para disipar la llama azur y derribarlo."
+  },
+  {
+    "name": "Somnacanth",
+    "type": "Leviathan",
+    "game": "Rise",
+    "threat": 3,
+    "weaknesses": {
+      "Thunder": 3,
+      "Fire": 2,
+      "Dragon": 1,
+      "Water": 0,
+      "Ice": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Somnacanth_Icon.png",
+    "note": "Expulsa esporas somníferas. Rompe la cresta de su cabeza con armas de Rayo para interrumpir sus cantos e infligirle daño masivo."
+  },
+  {
+    "name": "Teostra",
+    "type": "Elder Dragon",
+    "game": "Rise",
+    "threat": 5,
+    "weaknesses": {
+      "Water": 3,
+      "Ice": 2,
+      "Dragon": 1,
+      "Fire": 0,
+      "Thunder": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Teostra_Icon.png",
+    "note": "Emite un aura de llamas y polvo de nitro. Usa armas de Agua o Hielo en su cabeza para extinguir su aura antes de que ejecute la Supernova."
+  },
+  {
+    "name": "Tetranadon",
+    "type": "Amphibian",
+    "game": "Rise",
+    "threat": 2,
+    "weaknesses": {
+      "Thunder": 3,
+      "Fire": 2,
+      "Ice": 1,
+      "Water": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Tetranadon_Icon.png",
+    "note": "Traga grandes cantidades de agua y grava para inflar su vientre. Ataca su estómago abultado con armas de Rayo para obligarlo a expulsar el agua."
+  },
+  {
+    "name": "Thunder Serpent Narwa",
+    "type": "Elder Dragon",
+    "game": "Rise",
+    "threat": 5,
+    "weaknesses": {
+      "Dragon": 3,
+      "Ice": 2,
+      "Fire": 1,
+      "Water": 0,
+      "Thunder": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHR_Narwa.png",
+    "note": "Flota boca abajo alterando campos magnéticos. Concentra tus disparos de balista y ataques de Dragón en su saco eléctrico pectoral."
+  },
+  {
+    "name": "Tigrex",
+    "type": "Flying Wyvern",
+    "game": "Rise",
+    "threat": 4,
+    "weaknesses": {
+      "Thunder": 3,
+      "Dragon": 2,
+      "Water": 1,
+      "Fire": 0,
+      "Ice": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Tigrex_Icon.png",
+    "note": "Cargas frenéticas continuas. Romper las garras de sus alas hace que tropiece al intentar girar abruptamente en sus carrerillas."
+  },
+  {
+    "name": "Tobi-Kadachi",
+    "type": "Fanged Wyvern",
+    "game": "Rise",
+    "threat": 2,
+    "weaknesses": {
+      "Water": 3,
+      "Fire": 2,
+      "Ice": 1,
+      "Thunder": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Tobi-Kadachi_Icon.png",
+    "note": "Carga electricidad en su pelaje trepando por superficies. Ataca su cola esponjosa con armas de Agua para disipar la carga estática."
+  },
+  {
+    "name": "Violet Mizutsune",
+    "type": "Leviathan",
+    "game": "Sunbreak",
+    "threat": 6,
+    "weaknesses": {
+      "Ice": 3,
+      "Thunder": 2,
+      "Dragon": 1,
+      "Fire": 0,
+      "Water": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/VioletMizuIcon.png",
+    "note": "Especie rara que produce burbujas con gas inflamable blanco y violeta. Cuando concentre la gran esfera volcánica, atácala con Hielo para destruirla."
+  },
+  {
+    "name": "Volvidon",
+    "type": "Fanged Beast",
+    "game": "Rise",
+    "threat": 2,
+    "weaknesses": {
+      "Water": 3,
+      "Ice": 2,
+      "Thunder": 1,
+      "Fire": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Volvidon_Icon.png",
+    "note": "Se enrolla en bola para rodar salvajemente. Golpéalo o interrúmpelo con bombas para hacerlo salir despedido y derribado."
+  },
+  {
+    "name": "Wind Serpent Ibushi",
+    "type": "Elder Dragon",
+    "game": "Rise",
+    "threat": 5,
+    "weaknesses": {
+      "Dragon": 3,
+      "Fire": 2,
+      "Ice": 1,
+      "Water": 0,
+      "Thunder": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Wind_Serpent_Ibushi_Icon.png",
+    "note": "Flota usando sacos de viento dorsales. Dispara con el Cordóptero o cañones a sus vesículas infladas para derribarlo en medio del aire."
+  },
+  {
+    "name": "Zinogre",
+    "type": "Fanged Wyvern",
+    "game": "Rise",
+    "threat": 4,
+    "weaknesses": {
+      "Ice": 3,
+      "Water": 2,
+      "Fire": 1,
+      "Thunder": 0,
+      "Dragon": 0
+    },
+    "icon": "MHR_Monster_Icons_HD/png/MHRise-Zinogre_Icon.png",
+    "note": "Aúlla llamando a los bichos eléctricos para sobrecargarse. Ataca su cabeza con Hielo mientras aúlla para causarle un grave derribo."
+  }
+]
